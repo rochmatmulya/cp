@@ -1994,8 +1994,8 @@ body.iz-lock{overflow:hidden}
         </div>
       </div>
       <div class="hero-meta">
-        <div class="hm"><span class="hm-l">Period</span><span class="hm-v" id="heroPeriod">1 Jul – 6 Dec 2026</span></div>
-        <div class="hm"><span class="hm-l">Cut-off Date</span><span class="hm-v" id="heroCutoff">6 Dec 2026</span></div>
+        <div class="hm"><span class="hm-l">Period</span><span class="hm-v" id="heroPeriod">1 Jul – 13 Dec 2026</span></div>
+        <div class="hm"><span class="hm-l">Cut-off Date</span><span class="hm-v" id="heroCutoff">13 Dec 2026</span></div>
         <div class="hm"><span class="hm-l">Current Phase</span><span class="hm-v" id="heroPhase">Sustenance</span></div>
       </div>
     </section>
@@ -2021,7 +2021,7 @@ body.iz-lock{overflow:hidden}
         <div class="kpi-value">10.4M</div>
         <div class="kpi-index"><span>Index N-1: <b>1.05</b></span><span class="kpi-arrow good">▲</span></div>
       </article></div>
-        <div class="kpi-notes" id="kpiNotes"><div class="note"><i></i>Sell-out result cut off 6 Dec 2026, source GSCM</div><div class="note"><i></i>Search = Search Volume (SIT)</div></div></div>
+        <div class="kpi-notes" id="kpiNotes"><div class="note"><i></i>Sell-out result cut off 13 Dec 2026, source GSCM</div><div class="note"><i></i>Search = Search Volume (SIT)</div></div></div>
     </div></section>
 
     <section class="section hidden-sec" id="sec-analysis">
@@ -4707,7 +4707,7 @@ function renderKPIs(prod, kpis) {
   }).join('');
 
   const notes = [
-    'Sell-out result cut off 6 Dec 2026, source GSCM',
+    'Sell-out result cut off 13 Dec 2026, source GSCM',
     prod === 'A08' ? 'Search = Search by Search Volume number' : isSpecial(prod) ? 'Search = Search by Google Search Trend number' : 'Search = Search Volume (SIT)'
   ];
   $('kpiNotes').innerHTML = notes.map(t => `<div class="note"><i></i>${t}</div>`).join('');
